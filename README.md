@@ -33,4 +33,4 @@
 - Υπόθεση 1 (intraday 5′/15′): [results/BACKTEST.md](results/BACKTEST.md) — απέτυχε
 - Υπόθεση 2 (4ω/ημέρα): [results/BACKTEST_TREND.md](results/BACKTEST_TREND.md) — πέρασε μόνο το Donchian 4ω
 
-_Ενημερώθηκε αυτόματα: 11/12/2026 15:12_
+_Ενημερώθηκε αυτόματα: 11/12/2026 15:13_
