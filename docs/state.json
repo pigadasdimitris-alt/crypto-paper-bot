@@ -22,8 +22,8 @@
    "stop": 1433.7461432954767,
    "stop_pct": -5.31,
    "exit_level": 1413.09,
-   "last_price": 1546.56,
-   "last_pct": 2.15,
+   "last_price": 1542.62,
+   "last_pct": 1.88,
    "peak_price": 1584.96,
    "peak_pct": 4.68
   },
@@ -39,8 +39,8 @@
    "stop": 44699.649173078586,
    "stop_pct": -4.73,
    "exit_level": 43772.8,
-   "last_price": 46983.78,
-   "last_pct": 0.13,
+   "last_price": 46891.01,
+   "last_pct": -0.06,
    "peak_price": 47418.16,
    "peak_pct": 1.06
   },
@@ -56,8 +56,8 @@
    "stop": 56.94953020992389,
    "stop_pct": -4.88,
    "exit_level": 54.61,
-   "last_price": 59.84,
-   "last_pct": -0.05,
+   "last_price": 59.78,
+   "last_pct": -0.15,
    "peak_price": 60.64,
    "peak_pct": 1.29
   }
@@ -258,18 +258,18 @@
  ],
  "prices": {
   "BTC": {
-   "price": 46983.78,
-   "t": "2026-12-19T19:53:22Z",
+   "price": 46891.01,
+   "t": "2026-12-19T19:58:22Z",
    "src": "coinbase+kraken"
   },
   "ETH": {
-   "price": 1546.56,
-   "t": "2026-12-19T19:53:22Z",
+   "price": 1542.62,
+   "t": "2026-12-19T19:58:22Z",
    "src": "coinbase+kraken"
   },
   "SOL": {
-   "price": 59.84,
-   "t": "2026-12-19T19:53:22Z",
+   "price": 59.78,
+   "t": "2026-12-19T19:58:22Z",
    "src": "coinbase+kraken"
   }
  },
@@ -311,7 +311,7 @@
   "entries": 3
  },
  "stats": {
-  "cycles": 39444,
+  "cycles": 39449,
   "price_rejects": 159,
   "price_confirms": 0,
   "bars_checked": 501,
@@ -15777,6 +15777,10 @@
   [
    "2026-12-19T19:44:23Z",
    173.5905
+  ],
+  [
+   "2026-12-19T19:54:23Z",
+   173.4566
   ]
  ],
  "log": [
@@ -16981,7 +16985,7 @@
    "msg": "SOL: οι πηγές διαφωνούν (Coinbase 60.17 / Kraken 59.56) — η τιμή αγνοείται"
   }
  ],
- "last_run": "2026-12-19T19:53:23Z",
+ "last_run": "2026-12-19T19:58:23Z",
  "next_id": 12,
  "last_exit": {
   "SOL": "2026-12-02T23:22:05Z",
