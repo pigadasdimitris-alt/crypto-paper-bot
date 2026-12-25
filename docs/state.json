@@ -22,8 +22,8 @@
    "stop": 45750.65882648908,
    "stop_pct": -4.67,
    "exit_level": 46075.1,
-   "last_price": 49500.6,
-   "last_pct": 3.14,
+   "last_price": 49428.75,
+   "last_pct": 2.99,
    "peak_price": 49893.55,
    "peak_pct": 3.96
   }
@@ -296,18 +296,18 @@
  ],
  "prices": {
   "BTC": {
-   "price": 49500.6,
-   "t": "2026-12-25T02:42:22Z",
+   "price": 49428.75,
+   "t": "2026-12-25T02:47:22Z",
    "src": "coinbase+kraken"
   },
   "ETH": {
-   "price": 1567.44,
-   "t": "2026-12-25T02:42:22Z",
+   "price": 1564.7,
+   "t": "2026-12-25T02:47:22Z",
    "src": "coinbase+kraken"
   },
   "SOL": {
-   "price": 61.52,
-   "t": "2026-12-25T02:42:22Z",
+   "price": 61.45,
+   "t": "2026-12-25T02:47:22Z",
    "src": "coinbase+kraken"
   }
  },
@@ -349,7 +349,7 @@
   "entries": 0
  },
  "stats": {
-  "cycles": 47069,
+  "cycles": 47074,
   "price_rejects": 159,
   "price_confirms": 0,
   "bars_checked": 594,
@@ -20019,7 +20019,7 @@
    "msg": "SOL: κερί 4ω έκλεισε $61.18 — χωρίς σήμα (σπάσιμο πάνω από $62.44, έξοδος κάτω από $57.85)"
   }
  ],
- "last_run": "2026-12-25T02:42:23Z",
+ "last_run": "2026-12-25T02:47:22Z",
  "next_id": 13,
  "last_exit": {
   "SOL": "2026-12-21T12:00:23Z",
