@@ -22,8 +22,8 @@
    "stop": 1582.5948969184526,
    "stop_pct": -3.78,
    "exit_level": 1528.24,
-   "last_price": 1592.0,
-   "last_pct": -3.21,
+   "last_price": 1583.06,
+   "last_pct": -3.75,
    "peak_price": 1652.75,
    "peak_pct": 0.49
   }
@@ -368,18 +368,18 @@
  ],
  "prices": {
   "BTC": {
-   "price": 49335.82,
-   "t": "2026-12-31T16:25:29Z",
+   "price": 49140.91,
+   "t": "2026-12-31T16:30:29Z",
    "src": "coinbase+kraken"
   },
   "ETH": {
-   "price": 1592.0,
-   "t": "2026-12-31T16:25:29Z",
+   "price": 1583.06,
+   "t": "2026-12-31T16:30:29Z",
    "src": "coinbase+kraken"
   },
   "SOL": {
-   "price": 59.23,
-   "t": "2026-12-31T16:25:29Z",
+   "price": 59.05,
+   "t": "2026-12-31T16:30:29Z",
    "src": "coinbase+kraken"
   }
  },
@@ -421,7 +421,7 @@
   "entries": 2
  },
  "stats": {
-  "cycles": 56544,
+  "cycles": 56549,
   "price_rejects": 159,
   "price_confirms": 0,
   "bars_checked": 714,
@@ -23807,7 +23807,7 @@
    "msg": "ΠΩΛΗΣΗ #14 BTC @ $49,314.81 — stop — -2.11$"
   }
  ],
- "last_run": "2026-12-31T16:25:29Z",
+ "last_run": "2026-12-31T16:30:29Z",
  "next_id": 16,
  "last_exit": {
   "SOL": "2026-12-21T12:00:23Z",
