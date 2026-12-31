@@ -374,18 +374,18 @@
  ],
  "prices": {
   "BTC": {
-   "price": 49063.77,
-   "t": "2026-12-31T16:59:48Z",
+   "price": 49085.09,
+   "t": "2026-12-31T17:04:48Z",
    "src": "coinbase+kraken"
   },
   "ETH": {
-   "price": 1584.96,
-   "t": "2026-12-31T16:59:48Z",
+   "price": 1583.02,
+   "t": "2026-12-31T17:04:48Z",
    "src": "coinbase+kraken"
   },
   "SOL": {
-   "price": 59.25,
-   "t": "2026-12-31T16:59:48Z",
+   "price": 59.23,
+   "t": "2026-12-31T17:04:48Z",
    "src": "coinbase+kraken"
   }
  },
@@ -427,7 +427,7 @@
   "entries": 2
  },
  "stats": {
-  "cycles": 56579,
+  "cycles": 56584,
   "price_rejects": 159,
   "price_confirms": 0,
   "bars_checked": 714,
@@ -23825,7 +23825,7 @@
    "msg": "ΠΩΛΗΣΗ #15 ETH @ $1,582.10 — stop — -2.25$"
   }
  ],
- "last_run": "2026-12-31T16:59:48Z",
+ "last_run": "2026-12-31T17:04:48Z",
  "next_id": 16,
  "last_exit": {
   "SOL": "2026-12-21T12:00:23Z",
